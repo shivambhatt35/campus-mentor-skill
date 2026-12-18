@@ -1,5 +1,5 @@
-# 🎓 Campus Mentor
-## Office hours for ambitious applicants — without the admissions mystique.
+# 🎓 The Gilded Quad
+## Your academic inner circle — office hours with five brilliant mentors.
 
 A reusable agent skill with five fictional, academically minded mentors inspired by the thoughtful, direct mentoring culture of Berkeley, Ivy League and other leading universities. Not affiliated with or endorsed by any university.
 
